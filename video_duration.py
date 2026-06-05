@@ -16,7 +16,7 @@ def files_length(folder_path):
                     total_seconds += video.duration
                     print(f"{file.name} --> {video.duration/60:.2f}min")
             except Exception as e:
-                print(f"Skipping {file.name}: Not a video or error occurred.")
+                print(e)
 
     #Calculations for hr, min, sec
     hours = int(total_seconds // 3600)
